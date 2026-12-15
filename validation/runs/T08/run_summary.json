@@ -1,0 +1,22 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/synthetic/t08_boundaries.csv",
+  "result": "PARTIAL",
+  "records_read": 6,
+  "accepted": 5,
+  "rejected_records": 1,
+  "error_codes": {
+    "E_OUT_OF_RANGE": 1
+  },
+  "accepted_by_sensor": {
+    "current": 1,
+    "temperature": 2,
+    "voltage": 2
+  },
+  "accepted_by_status": {
+    "closed": 2,
+    "open": 2,
+    "pending": 1
+  },
+  "threshold_exceeded_count": 3
+}

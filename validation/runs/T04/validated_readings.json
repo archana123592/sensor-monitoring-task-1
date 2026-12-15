@@ -1,0 +1,22 @@
+[
+  {
+    "sample_id": "SAMPLE-9102",
+    "timestamp": "2026-02-01T09:00:00Z",
+    "sensor": "current",
+    "value": 30,
+    "unit": "mA",
+    "threshold": 50,
+    "status": "open",
+    "threshold_exceeded": false
+  },
+  {
+    "sample_id": "SAMPLE-9104",
+    "timestamp": "2026-02-01T11:00:00Z",
+    "sensor": "voltage",
+    "value": 20,
+    "unit": "V",
+    "threshold": 60,
+    "status": "closed",
+    "threshold_exceeded": false
+  }
+]

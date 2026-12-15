@@ -1,0 +1,5 @@
+sample_id,timestamp,sensor,value,threshold,status
+SAMPLE-9001,2026-02-01T08:00:00Z,temperature,300,60,open
+SAMPLE-9002,2026-02-01T09:00:00Z,voltage,-5,50,open
+SAMPLE-9003,2026-02-01T10:00:00Z,current,40,50,closed
+SAMPLE-9004,2026-02-01T11:00:00Z,temperature,45,55,pending

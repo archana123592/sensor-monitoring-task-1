@@ -1,0 +1,20 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/original/mock-input.json",
+  "result": "OK",
+  "records_read": 24,
+  "accepted": 24,
+  "rejected_records": 0,
+  "error_codes": {},
+  "accepted_by_sensor": {
+    "current": 7,
+    "temperature": 9,
+    "voltage": 8
+  },
+  "accepted_by_status": {
+    "closed": 7,
+    "open": 6,
+    "pending": 11
+  },
+  "threshold_exceeded_count": 13
+}

@@ -1,0 +1,11 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/synthetic/t02b_zero_byte.csv",
+  "result": "FATAL",
+  "error_code": "E_EMPTY_INPUT",
+  "message": "file is empty (no header row)",
+  "records_read": 0,
+  "accepted": 0,
+  "rejected_records": 0,
+  "error_codes": {}
+}

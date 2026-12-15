@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,unit,threshold,status,threshold_exceeded
+SAMPLE-9207,2026-02-01T12:00:00Z,current,31,mA,50,open,false

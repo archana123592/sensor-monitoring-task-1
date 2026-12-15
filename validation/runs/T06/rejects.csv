@@ -1,0 +1,2 @@
+location,sample_id,field,code,message,raw_record
+line 3,SAMPLE-9301,sample_id,E_DUPLICATE_ID,'SAMPLE-9301' already appeared earlier in this input,"{""sample_id"": ""SAMPLE-9301"", ""sensor"": ""voltage"", ""status"": ""open"", ""threshold"": ""60"", ""timestamp"": ""2026-02-01T09:00:00Z"", ""value"": ""12""}"

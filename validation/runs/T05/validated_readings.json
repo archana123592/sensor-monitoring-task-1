@@ -1,0 +1,12 @@
+[
+  {
+    "sample_id": "SAMPLE-9207",
+    "timestamp": "2026-02-01T12:00:00Z",
+    "sensor": "current",
+    "value": 31,
+    "unit": "mA",
+    "threshold": 50,
+    "status": "open",
+    "threshold_exceeded": false
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "sample_id": "SAMPLE-0001",
+    "timestamp": "2026-01-01T08:00:00Z",
+    "sensor": "voltage",
+    "value": 42,
+    "threshold": 60,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0002",
+    "timestamp": "2026-01-01T09:00:00Z",
+    "sensor": "current",
+    "value": 14,
+    "threshold": 57,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0003",
+    "timestamp": "2026-01-01T10:00:00Z",
+    "sensor": "temperature",
+    "value": 71,
+    "threshold": 56,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0004",
+    "timestamp": "2026-01-01T11:00:00Z",
+    "sensor": "voltage",
+    "value": 87,
+    "threshold": 48,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0005",
+    "timestamp": "2026-01-01T12:00:00Z",
+    "sensor": "temperature",
+    "value": 17,
+    "threshold": 48,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0006",
+    "timestamp": "2026-01-01T13:00:00Z",
+    "sensor": "temperature",
+    "value": 25,
+    "threshold": 57,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0007",
+    "timestamp": "2026-01-01T14:00:00Z",
+    "sensor": "temperature",
+    "value": 82,
+    "threshold": 59,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0008",
+    "timestamp": "2026-01-01T15:00:00Z",
+    "sensor": "current",
+    "value": 59,
+    "threshold": 42,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0009",
+    "timestamp": "2026-01-01T16:00:00Z",
+    "sensor": "voltage",
+    "value": 73,
+    "threshold": 50,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0010",
+    "timestamp": "2026-01-01T17:00:00Z",
+    "sensor": "current",
+    "value": 22,
+    "threshold": 40,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0011",
+    "timestamp": "2026-01-01T18:00:00Z",
+    "sensor": "voltage",
+    "value": 36,
+    "threshold": 51,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0012",
+    "timestamp": "2026-01-01T19:00:00Z",
+    "sensor": "voltage",
+    "value": 74,
+    "threshold": 57,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0013",
+    "timestamp": "2026-01-01T20:00:00Z",
+    "sensor": "current",
+    "value": 9,
+    "threshold": 57,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0014",
+    "timestamp": "2026-01-01T21:00:00Z",
+    "sensor": "voltage",
+    "value": 56,
+    "threshold": 51,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0015",
+    "timestamp": "2026-01-01T22:00:00Z",
+    "sensor": "temperature",
+    "value": 73,
+    "threshold": 40,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0016",
+    "timestamp": "2026-01-01T23:00:00Z",
+    "sensor": "voltage",
+    "value": 19,
+    "threshold": 54,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0017",
+    "timestamp": "2026-01-02T00:00:00Z",
+    "sensor": "temperature",
+    "value": 6,
+    "threshold": 41,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0018",
+    "timestamp": "2026-01-02T01:00:00Z",
+    "sensor": "current",
+    "value": 72,
+    "threshold": 51,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0019",
+    "timestamp": "2026-01-02T02:00:00Z",
+    "sensor": "temperature",
+    "value": 54,
+    "threshold": 53,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0020",
+    "timestamp": "2026-01-02T03:00:00Z",
+    "sensor": "voltage",
+    "value": 26,
+    "threshold": 52,
+    "status": "closed"
+  },
+  {
+    "sample_id": "SAMPLE-0021",
+    "timestamp": "2026-01-02T04:00:00Z",
+    "sensor": "temperature",
+    "value": 92,
+    "threshold": 52,
+    "status": "open"
+  },
+  {
+    "sample_id": "SAMPLE-0022",
+    "timestamp": "2026-01-02T05:00:00Z",
+    "sensor": "current",
+    "value": 35,
+    "threshold": 50,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0023",
+    "timestamp": "2026-01-02T06:00:00Z",
+    "sensor": "current",
+    "value": 52,
+    "threshold": 41,
+    "status": "pending"
+  },
+  {
+    "sample_id": "SAMPLE-0024",
+    "timestamp": "2026-01-02T07:00:00Z",
+    "sensor": "temperature",
+    "value": 85,
+    "threshold": 52,
+    "status": "pending"
+  }
+]

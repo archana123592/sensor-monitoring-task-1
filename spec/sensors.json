@@ -1,0 +1,11 @@
+{
+  "interface_name": "virtual-sensor-reading",
+  "interface_version": "1.0.0",
+  "timestamp_format": "YYYY-MM-DDTHH:MM:SSZ (ISO 8601, UTC, 'Z' suffix mandatory)",
+  "sensors": {
+    "voltage":     {"unit": "V",  "min": 0,   "max": 100, "c_enum": "SENSOR_VOLTAGE"},
+    "current":     {"unit": "mA", "min": 0,   "max": 100, "c_enum": "SENSOR_CURRENT"},
+    "temperature": {"unit": "degC", "min": -40, "max": 125, "c_enum": "SENSOR_TEMPERATURE"}
+  },
+  "statuses": ["open", "pending", "closed"]
+}

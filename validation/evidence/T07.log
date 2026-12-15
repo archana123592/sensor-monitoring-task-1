@@ -1,0 +1,8 @@
+TEST T07: Same data as JSON (mock-input.json) gives same result as CSV
+COMMAND: python3 src/validate_interface.py input/original/mock-input.json --outdir validation/runs/T07
+EXPECTED: Exit 0; 24 accepted; output byte-identical to T01 output
+--- validator stdout ---
+RESULT: OK  read=24 accepted=24 rejected=0
+--- exit code: 0 ---
+OBSERVED: exit=0; accepted=24; rejected=0; validated_readings.csv from mock-input.json is byte-identical to the one from practice-data.csv
+RESULT: PASS

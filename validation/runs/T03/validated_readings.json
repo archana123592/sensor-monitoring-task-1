@@ -1,0 +1,22 @@
+[
+  {
+    "sample_id": "SAMPLE-9003",
+    "timestamp": "2026-02-01T10:00:00Z",
+    "sensor": "current",
+    "value": 40,
+    "unit": "mA",
+    "threshold": 50,
+    "status": "closed",
+    "threshold_exceeded": false
+  },
+  {
+    "sample_id": "SAMPLE-9004",
+    "timestamp": "2026-02-01T11:00:00Z",
+    "sensor": "temperature",
+    "value": 45,
+    "unit": "degC",
+    "threshold": 55,
+    "status": "pending",
+    "threshold_exceeded": false
+  }
+]

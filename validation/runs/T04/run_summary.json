@@ -1,0 +1,20 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/synthetic/t04_missing_value.csv",
+  "result": "PARTIAL",
+  "records_read": 4,
+  "accepted": 2,
+  "rejected_records": 2,
+  "error_codes": {
+    "E_MISSING_FIELD": 2
+  },
+  "accepted_by_sensor": {
+    "current": 1,
+    "voltage": 1
+  },
+  "accepted_by_status": {
+    "closed": 1,
+    "open": 1
+  },
+  "threshold_exceeded_count": 0
+}

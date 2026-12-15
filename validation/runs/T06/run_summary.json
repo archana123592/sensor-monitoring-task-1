@@ -1,0 +1,18 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/synthetic/t06_duplicate_id.csv",
+  "result": "PARTIAL",
+  "records_read": 3,
+  "accepted": 2,
+  "rejected_records": 1,
+  "error_codes": {
+    "E_DUPLICATE_ID": 1
+  },
+  "accepted_by_sensor": {
+    "voltage": 2
+  },
+  "accepted_by_status": {
+    "open": 2
+  },
+  "threshold_exceeded_count": 0
+}

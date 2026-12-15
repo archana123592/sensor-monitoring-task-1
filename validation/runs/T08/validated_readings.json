@@ -1,0 +1,52 @@
+[
+  {
+    "sample_id": "SAMPLE-9401",
+    "timestamp": "2026-02-01T08:00:00Z",
+    "sensor": "voltage",
+    "value": 50,
+    "unit": "V",
+    "threshold": 50,
+    "status": "open",
+    "threshold_exceeded": false
+  },
+  {
+    "sample_id": "SAMPLE-9402",
+    "timestamp": "2026-02-01T09:00:00Z",
+    "sensor": "voltage",
+    "value": 51,
+    "unit": "V",
+    "threshold": 50,
+    "status": "open",
+    "threshold_exceeded": true
+  },
+  {
+    "sample_id": "SAMPLE-9403",
+    "timestamp": "2026-02-01T10:00:00Z",
+    "sensor": "temperature",
+    "value": -40,
+    "unit": "degC",
+    "threshold": 125,
+    "status": "closed",
+    "threshold_exceeded": false
+  },
+  {
+    "sample_id": "SAMPLE-9404",
+    "timestamp": "2026-02-01T11:00:00Z",
+    "sensor": "temperature",
+    "value": 125,
+    "unit": "degC",
+    "threshold": -40,
+    "status": "closed",
+    "threshold_exceeded": true
+  },
+  {
+    "sample_id": "SAMPLE-9405",
+    "timestamp": "2026-02-01T12:00:00Z",
+    "sensor": "current",
+    "value": 100,
+    "unit": "mA",
+    "threshold": 0,
+    "status": "pending",
+    "threshold_exceeded": true
+  }
+]

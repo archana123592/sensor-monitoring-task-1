@@ -1,0 +1,3 @@
+location,sample_id,field,code,message,raw_record
+line 2,SAMPLE-9101,value,E_MISSING_FIELD,'value' is missing or empty (not imputed),"{""sample_id"": ""SAMPLE-9101"", ""sensor"": ""voltage"", ""status"": ""open"", ""threshold"": ""60"", ""timestamp"": ""2026-02-01T08:00:00Z"", ""value"": """"}"
+line 4,SAMPLE-9103,threshold,E_MISSING_FIELD,'threshold' is missing or empty (not imputed),"{""sample_id"": ""SAMPLE-9103"", ""sensor"": ""temperature"", ""status"": ""pending"", ""threshold"": """", ""timestamp"": ""2026-02-01T10:00:00Z"", ""value"": ""55""}"

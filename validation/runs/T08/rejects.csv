@@ -1,0 +1,2 @@
+location,sample_id,field,code,message,raw_record
+line 7,SAMPLE-9406,value,E_OUT_OF_RANGE,"value 100.5 outside [0, 100] mA for current (not clamped)","{""sample_id"": ""SAMPLE-9406"", ""sensor"": ""current"", ""status"": ""pending"", ""threshold"": ""0"", ""timestamp"": ""2026-02-01T13:00:00Z"", ""value"": ""100.5""}"

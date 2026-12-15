@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VirtualSensorReading v1.0.0",
+  "description": "One reading from a simulated sensor. Value and threshold share the unit of the sensor (V, mA, degC). Per-sensor numeric ranges are defined in spec/sensors.json and enforced by src/validate_interface.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sample_id", "timestamp", "sensor", "value", "threshold", "status"],
+  "properties": {
+    "sample_id": {"type": "string", "pattern": "^SAMPLE-[0-9]{4}$", "description": "Synthetic identifier, unique within one input file. Text, never numeric."},
+    "timestamp": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", "description": "UTC instant, ISO 8601."},
+    "sensor":    {"type": "string", "enum": ["voltage", "current", "temperature"]},
+    "value":     {"type": "number", "description": "Measured value in the sensor's unit."},
+    "threshold": {"type": "number", "description": "Limit for this reading, same unit as value."},
+    "status":    {"type": "string", "enum": ["open", "pending", "closed"], "description": "Workflow state of the sample (not an alarm state)."}
+  },
+  "allOf": [
+    {"if": {"properties": {"sensor": {"const": "voltage"}}},
+     "then": {"properties": {"value": {"minimum": 0, "maximum": 100}, "threshold": {"minimum": 0, "maximum": 100}}}},
+    {"if": {"properties": {"sensor": {"const": "current"}}},
+     "then": {"properties": {"value": {"minimum": 0, "maximum": 100}, "threshold": {"minimum": 0, "maximum": 100}}}},
+    {"if": {"properties": {"sensor": {"const": "temperature"}}},
+     "then": {"properties": {"value": {"minimum": -40, "maximum": 125}, "threshold": {"minimum": -40, "maximum": 125}}}}
+  ]
+}

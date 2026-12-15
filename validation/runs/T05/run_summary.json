@@ -1,0 +1,21 @@
+{
+  "interface_version": "1.0.0",
+  "input": "input/synthetic/t05_bad_labels.csv",
+  "result": "PARTIAL",
+  "records_read": 7,
+  "accepted": 1,
+  "rejected_records": 6,
+  "error_codes": {
+    "E_BAD_NUMBER": 1,
+    "E_BAD_STATUS": 1,
+    "E_BAD_TIMESTAMP": 2,
+    "E_UNKNOWN_SENSOR": 2
+  },
+  "accepted_by_sensor": {
+    "current": 1
+  },
+  "accepted_by_status": {
+    "open": 1
+  },
+  "threshold_exceeded_count": 0
+}

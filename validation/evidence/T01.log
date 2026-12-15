@@ -1,0 +1,8 @@
+TEST T01: Normal input
+COMMAND: python3 src/validate_interface.py input/original/practice-data.csv --outdir validation/runs/T01
+EXPECTED: Exit 0; all 24 practice records accepted, 0 rejected, units V/mA/degC attached
+--- validator stdout ---
+RESULT: OK  read=24 accepted=24 rejected=0
+--- exit code: 0 ---
+OBSERVED: exit=0; accepted=24; rejected=0
+RESULT: PASS

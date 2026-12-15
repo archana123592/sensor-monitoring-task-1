@@ -1,0 +1,9 @@
+TEST T10: Zero-byte input file
+COMMAND: python3 src/validate_interface.py input/synthetic/t02b_zero_byte.csv --outdir validation/runs/T10
+EXPECTED: Exit 2 with E_EMPTY_INPUT; no output data file produced
+--- validator stdout ---
+RESULT: FATAL  E_EMPTY_INPUT: file is empty (no header row)
+No output data written (nothing is fabricated for empty/invalid input).
+--- exit code: 2 ---
+OBSERVED: exit=2; accepted=0; rejected=0; fatal=E_EMPTY_INPUT; files besides run_summary.json: none
+RESULT: PASS

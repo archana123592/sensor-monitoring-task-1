@@ -1,0 +1,10 @@
+TEST T06: Duplicate sample_id
+COMMAND: python3 src/validate_interface.py input/synthetic/t06_duplicate_id.csv --outdir validation/runs/T06
+EXPECTED: Exit 1; 2nd SAMPLE-9301 rejected with E_DUPLICATE_ID; first occurrence kept
+--- validator stdout ---
+RESULT: PARTIAL  read=3 accepted=2 rejected=1
+  E_DUPLICATE_ID: 1
+  REJECT line 3 [SAMPLE-9301] E_DUPLICATE_ID (sample_id): 'SAMPLE-9301' already appeared earlier in this input
+--- exit code: 1 ---
+OBSERVED: exit=1; accepted=2; rejected=1; codes={"E_DUPLICATE_ID": 1}
+RESULT: PASS

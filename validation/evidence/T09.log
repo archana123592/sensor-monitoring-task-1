@@ -1,0 +1,8 @@
+TEST T09: Derived flag and units cross-check against raw file
+COMMAND: python3 src/validate_interface.py input/original/practice-data.csv --outdir validation/runs/T09
+EXPECTED: threshold_exceeded count equals independent recount of value>threshold from the raw CSV
+--- validator stdout ---
+RESULT: OK  read=24 accepted=24 rejected=0
+--- exit code: 0 ---
+OBSERVED: exit=0; accepted=24; rejected=0; raw-file recount=13, validator count=13; units attached correctly=True
+RESULT: PASS
